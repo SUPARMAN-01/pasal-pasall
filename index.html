@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDT Sheriff - Criminal Code</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>SHERIFF MDT</h1>
+<p class="subtitle">Criminal Code System</p>
+
+<!-- PASAL A -->
+<div class="accordion">
+  <button class="accordion-header">Pasal A - Lalu Lintas</button>
+  <div class="accordion-body">
+    <label>
+      <input type="checkbox" data-denda="500" data-penjara="0" data-impound="1">
+      A01 - Melanggar Lampu Merah  
+      <small>Denda $500 | Impound 1 hari</small>
+    </label>
+
+    <label>
+      <input type="checkbox" data-denda="800" data-penjara="0" data-impound="2">
+      A02 - Ngebut di Jalan Umum  
+      <small>Denda $800 | Impound 2 hari</small>
+    </label>
+  </div>
+</div>
+
+<!-- PASAL B -->
+<div class="accordion">
+  <button class="accordion-header">Pasal B - Pelanggaran Umum</button>
+  <div class="accordion-body">
+    <label>
+      <input type="checkbox" data-denda="1500" data-penjara="5" data-impound="0">
+      B01 - Menghina Petugas  
+      <small>Denda $1500 | Penjara 5 bulan</small>
+    </label>
+
+    <label>
+      <input type="checkbox" data-denda="2000" data-penjara="6" data-impound="0">
+      B02 - Melawan Aparat  
+      <small>Denda $2000 | Penjara 6 bulan</small>
+    </label>
+  </div>
+</div>
+
+<!-- PASAL E -->
+<div class="accordion">
+  <button class="accordion-header">Pasal E - Senjata Ilegal</button>
+  <div class="accordion-body">
+    <label>
+      <input type="checkbox" data-denda="5000" data-penjara="12" data-impound="0">
+      E01 - Kepemilikan Senjata Api Ilegal  
+      <small>Denda $5000 | Penjara 12 bulan</small>
+    </label>
+
+    <label>
+      <input type="checkbox" data-denda="8000" data-penjara="20" data-impound="0">
+      E02 - Menjual Senjata Ilegal  
+      <small>Denda $8000 | Penjara 20 bulan</small>
+    </label>
+  </div>
+</div>
+
+<!-- PASAL E -->
+<div class="accordion">
+  <button class="accordion-header">Pasal E - Senjata Ilegal</button>
+  <div class="accordion-body">
+    <label>
+      <input type="checkbox" data-denda="5000" data-penjara="12" data-impound="0">
+      E01 - Kepemilikan Senjata Api Ilegal  
+      <small>Denda $5000 | Penjara 12 bulan</small>
+    </label>
+
+    <label>
+      <input type="checkbox" data-denda="8000" data-penjara="20" data-impound="0">
+      E02 - Menjual Senjata Ilegal  
+      <small>Denda $8000 | Penjara 20 bulan</small>
+    </label>
+  </div>
+</div>
+
+<button class="reset" onclick="resetAll()">RESET</button>
+
+<div class="result">
+  <h3>HASIL PENINDAKAN</h3>
+  <p>Total Denda: <span id="denda">$0</span></p>
+  <p>Total Penjara: <span id="penjara">0</span> bulan</p>
+  <p>Total Impound: <span id="impound">0</span> hari</p>
+</div>
+
+</div>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</body>
+</html>
